@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "note": "Served through cdn.jsdelivr.net/gh/MEXO-web/nawah-assets@main/<file>. Every entry names its licence and source; CREDITS.md must stay true.",
+ "models": [
+  {
+   "id": "poly-dominus-body-v2",
+   "name": "Dominus Body v2",
+   "author": "Max",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_line": "Dominus Body v2 · Max · CC BY 4.0 · via Poly Pizza",
+   "source": "Poly Pizza",
+   "source_url": "https://poly.pizza/m/1Gvsbc72Alm",
+   "file": "cars/c0e96faa-80e9-422f-a783-b1d7326b7c9b.glb",
+   "bytes": 630916,
+   "format": "glb",
+   "category": "cars"
+  },
+  {
+   "id": "poly-cartoon-banana-car",
+   "name": "cartoon banana car",
+   "author": "Felipe",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_line": "cartoon banana car · Felipe · CC BY 4.0 · via Poly Pizza",
+   "source": "Poly Pizza",
+   "source_url": "https://poly.pizza/m/1RjuCX8gI9w",
+   "file": "cars/834b3d40-b61f-411b-b63b-2adf51bc15c9.glb",
+   "bytes": 259768,
+   "format": "glb",
+   "category": "cars"
+  },
+  {
+   "id": "poly-rolls-royce",
+   "name": "Rolls Royce",
+   "author": "David",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_line": "Rolls Royce · David · CC BY 4.0 · via Poly Pizza",
+   "source": "Poly Pizza",
+   "source_url": "https://poly.pizza/m/3DtJTlxgO_U",
+   "file": "cars/1d9ec236-045a-44e6-8805-048378d618d8.glb",
+   "bytes": 434060,
+   "format": "glb",
+   "category": "cars"
+  },
+  {
+   "id": "poly-parking-lot",
+   "name": "Parking Lot",
+   "author": "Alex",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_line": "Parking Lot · Alex · CC BY 4.0 · via Poly Pizza",
+   "source": "Poly Pizza",
+   "source_url": "https://poly.pizza/m/4NYtgQKdVMy",
+   "file": "cars/21a1f34b-24ae-4d6d-a530-e96fc5635cbf.glb",
+   "bytes": 335100,
+   "format": "glb",
+   "category": "cars"
+  }
+ ],
+ "count": 4
+}
